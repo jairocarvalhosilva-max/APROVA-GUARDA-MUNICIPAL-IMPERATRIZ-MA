@@ -1,0 +1,6 @@
+{
+  "name": "APROVA GUARDA MUNICIPAL – IMPERATRIZ MA",
+  "description": "Plataforma completa de preparação para o concurso da Guarda Municipal de Imperatriz – MA, com aulas, videoaulas, mapas mentais, mais de 1.000 questões, simulados, plano de estudos, revisão inteligente, professor de IA e TAF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
